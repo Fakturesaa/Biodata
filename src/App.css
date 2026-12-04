@@ -1,0 +1,189 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f5f7;
+  color: #252b36;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 30px;
+}
+
+.profile-card,
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.profile-card {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.profile-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+.profile-card h1 {
+  font-size: 26px;
+}
+
+.role {
+  color: #64748b;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+.description {
+  max-width: 500px;
+  margin: 15px auto 0;
+  line-height: 1.7;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: stretch;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  font-size: 19px;
+  margin-bottom: 20px;
+}
+
+.biodata-card {
+  width: 100%;
+  display: block;
+  background: #ffffff;
+  padding: 25px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.biodata-card h2 {
+  margin-bottom: 20px;
+}
+
+.biodata-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.biodata-list p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0;
+  padding: 15px 0;
+  border-bottom: 1px solid #edf0f4;
+  color: #64748b;
+  font-size: 13px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.biodata-list p:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.biodata-list span {
+  color: #252b36;
+  text-align: right;
+  max-width: 65%;
+  overflow-wrap: anywhere;
+}
+
+.hobby-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hobby-item {
+  padding: 9px 12px;
+  background: #f1f3f6;
+  border-radius: 7px;
+  font-size: 12px;
+}
+
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.project-item {
+  display: flex;
+  flex-direction: column;
+  min-height: 330px;
+  background: #f8f9fb;
+  border: 1px solid #e5e7eb;
+  padding: 17px;
+  border-radius: 9px;
+}
+
+.project-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 7px;
+  margin-bottom: 12px;
+}
+
+.project-item h3 {
+  font-size: 15px;
+  margin-bottom: 9px;
+}
+
+.project-item p {
+  flex: 1;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.project-item small {
+  color: #6366f1;
+}
+
+footer {
+  text-align: center;
+  margin-top: 25px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .container {
+    margin: 20px auto;
+    padding: 16px;
+  }
+
+  .content-grid,
+  .project-list {
+    grid-template-columns: 1fr;
+  }
+
+  .biodata-list p {
+    font-size: 12px;
+  }
+}
