@@ -2,6 +2,8 @@
 
 Website biodata pribadi yang menampilkan profil, informasi diri, hobi, dan daftar proyek. Dibangun menggunakan React, TypeScript, dan Vite.
 
+**Demo:** https://biodataa-fakturesa.vercel.app/
+
 ## Fitur
 
 - Tampilan profil dan deskripsi singkat
