@@ -101,15 +101,16 @@ export const portfolioData = {
     ],
   },
   contact: {
-    eyebrow: "Tetap terhubung",
-    title: "Mari berdiskusi tentang ide berikutnya",
-    introduction:
-      "Punya pertanyaan atau ingin bekerja sama? Silakan hubungi saya lewat email atau akun sosial.",
-    emailLabel: "Email saya",
+    headlineLead: "Suka memecahkan masalah,",
+    headlineAccent: "bukan menambah masalah.",
+    name: "Anif Fakturesa Ravael",
+    role: "Pelajar · Web Developer",
+    status: "Terus belajar dan membangun proyek baru",
+    emailButtonLabel: "Email Saya",
     emailAddress: "fakturesaa@gmail.com",
     githubLabel: "GitHub",
-    githubUrl: "",
+    githubUrl: "https://github.com/Fakturesaa",
     instagramLabel: "Instagram",
-    instagramUrl: "",
+    instagramUrl: "https://www.instagram.com/fakturesaa/",
   },
 } as const;
