@@ -1,5 +1,6 @@
 export const portfolioData = {
   brand: "Portfolio.",
+  navigationLabel: "Navigasi utama",
   navigation: [
     { label: "Beranda", href: "#beranda" },
     { label: "Tentang", href: "#tentang" },
@@ -8,17 +9,23 @@ export const portfolioData = {
     { label: "Kontak", href: "#kontak" },
   ],
   hero: {
-    greeting: "Halo, saya",
-    name: "Anif",
-    role: "Pelajar",
-    introduction:
-      "Aku mungkin belum sampai di tujuan, tetapi aku sudah melangkah lebih jauh dari titik awal.",
-    image: "/image/pfp.webp",
+    image: "/image/foto.webp",
     imageAlt: "Foto profil Anif",
-    actions: [
-      { label: "Lihat proyek", href: "#proyek", style: "primary" },
-      { label: "Hubungi saya", href: "#kontak", style: "secondary" },
+    availability: "Tersedia untuk proyek baru, 2026",
+    headline: [
+      { text: "Anif Fakturesa Ravael," },
+      { text: " suka bikin", accent: true },
+      { text: " hal-hal dari nol," },
+      { text: " belajar sambil jalan." },
     ],
+    introduction:
+      "Web Developer yang fokus pada antarmuka cepat, rapi, dan enak dipakai. Dari rancangan sampai baris kode terakhir.",
+    metadata: [
+      { label: "Peran", value: "Junior Web Developer" },
+      { label: "Fokus", value: "Frontend & Backend" },
+      { label: "Berbasis di", value: "Indonesia" },
+    ],
+    scrollLabel: "Scroll",
   },
   themeToggle: {
     toLight: "Mode terang",
