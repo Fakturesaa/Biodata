@@ -52,6 +52,15 @@ export const portfolioData = {
   projects: {
     eyebrow: "Karya pilihan",
     title: "Proyek saya",
+    allTechnologies: "Semua",
+    technologiesLabel: "Filter proyek berdasarkan teknologi",
+    detailsLabel: "Lihat detail",
+    closeDetailsLabel: "Tutup detail proyek",
+    detailsHeading: "Teknologi yang digunakan",
+    projectTechnologiesLabel: "Teknologi proyek",
+    demoLabel: "Demo",
+    githubLabel: "GitHub",
+    emptyMessage: "Belum ada proyek dengan teknologi ini.",
     items: [
       {
         title: "Inventaris Barang",
@@ -60,6 +69,8 @@ export const portfolioData = {
         technologies: ["Laravel", "MySQL", "Bootstrap"],
         image: "/image/Project1.webp",
         imageAlt: "Tampilan aplikasi Inventaris Barang",
+        demoUrl: "",
+        githubUrl: "",
       },
       {
         title: "Hoax Guard",
@@ -68,6 +79,8 @@ export const portfolioData = {
         technologies: ["React", "TypeScript", "Vite", "Tailwind CSS"],
         image: "/image/Project2.webp",
         imageAlt: "Tampilan proyek Hoax Guard",
+        demoUrl: "",
+        githubUrl: "",
       },
       {
         title: "Website Kelas",
@@ -76,6 +89,8 @@ export const portfolioData = {
         technologies: ["React", "JavaScript", "CSS"],
         image: "/image/Project3.webp",
         imageAlt: "Tampilan Website Kelas",
+        demoUrl: "",
+        githubUrl: "",
       },
     ],
   },
