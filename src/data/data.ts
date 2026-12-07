@@ -20,4 +20,15 @@ export const portfolioData = {
       { label: "Hubungi saya", href: "#kontak", style: "secondary" },
     ],
   },
+  about: {
+    eyebrow: "Kenali saya",
+    title: "Tentang saya",
+    role: "Pelajar · Web Developer",
+    paragraphs: [
+      "Saya sedang mempelajari pengembangan web dan senang mengubah ide menjadi halaman yang mudah dipahami dan digunakan.",
+      "Saya terus mengasah kemampuan dengan membangun proyek, belajar teknologi baru, dan memperbaiki hasil karya saya dari waktu ke waktu.",
+    ],
+    imageAlt: "Foto Anif untuk bagian tentang saya",
+    linkLabel: "Kembali ke beranda",
+  },
 } as const;
