@@ -49,4 +49,34 @@ export const portfolioData = {
       },
     ],
   },
+  projects: {
+    eyebrow: "Karya pilihan",
+    title: "Proyek saya",
+    items: [
+      {
+        title: "Inventaris Barang",
+        category: "Aplikasi web",
+        description: "Aplikasi untuk membantu mencatat dan mengelola barang inventaris.",
+        technologies: ["Laravel", "MySQL", "Bootstrap"],
+        image: "/image/Project1.webp",
+        imageAlt: "Tampilan aplikasi Inventaris Barang",
+      },
+      {
+        title: "Hoax Guard",
+        category: "Aplikasi web",
+        description: "Proyek web untuk membantu pengguna memeriksa informasi dan mengenali berita hoaks.",
+        technologies: ["React", "TypeScript", "Vite", "Tailwind CSS"],
+        image: "/image/Project2.webp",
+        imageAlt: "Tampilan proyek Hoax Guard",
+      },
+      {
+        title: "Website Kelas",
+        category: "Website",
+        description: "Website informasi untuk kelas Rekayasa Perangkat Lunak.",
+        technologies: ["React", "JavaScript", "CSS"],
+        image: "/image/Project3.webp",
+        imageAlt: "Tampilan Website Kelas",
+      },
+    ],
+  },
 } as const;
