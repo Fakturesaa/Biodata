@@ -34,6 +34,8 @@ export type PortfolioData = {
         closeProject: string;
         viewDemo: string;
         viewCode: string;
+        githubLabel: string;
+        instagramLabel: string;
     };
 
     about: string[];

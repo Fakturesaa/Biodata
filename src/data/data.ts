@@ -21,6 +21,8 @@ export const portfolioData: PortfolioData = {
         closeProject: "Tutup detail proyek",
         viewDemo: "Lihat demo",
         viewCode: "Lihat kode",
+        githubLabel: "GitHub",
+        instagramLabel: "Instagram",
     },
 
     about: [
