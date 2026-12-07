@@ -36,7 +36,7 @@ export const portfolioData = {
   about: {
     eyebrow: "Kenali saya",
     title: "Tentang saya",
-    role: "Pelajar · Web Developer",
+    role: "Pelajar",
     paragraphs: [
       "Saya sedang mempelajari pengembangan web dan senang mengubah ide menjadi halaman yang mudah dipahami dan digunakan.",
       "Saya terus mengasah kemampuan dengan membangun proyek, belajar teknologi baru, dan memperbaiki hasil karya saya dari waktu ke waktu.",
