@@ -1,6 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap");
 
 :root {
+  color-scheme: dark;
   font-family: "DM Sans", Arial, sans-serif;
   color: #f5f7fb;
   background: #151a26;
@@ -14,6 +15,15 @@
   --hero-muted: #c3c9d5;
   --hero-cyan: #00e5ef;
   --hero-panel: #303846;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --hero-bg: #f3f6fb;
+  --hero-text: #17212d;
+  --hero-muted: #4d5a6b;
+  --hero-cyan: #007b87;
+  --hero-panel: #e3e9f1;
 }
 
 * {
@@ -44,6 +54,11 @@ a {
 }
 
 a:focus-visible {
+  outline: 3px solid var(--hero-cyan);
+  outline-offset: 4px;
+}
+
+button:focus-visible {
   outline: 3px solid var(--hero-cyan);
   outline-offset: 4px;
 }
@@ -79,6 +94,25 @@ a:focus-visible {
   font-size: 1.05rem;
   font-weight: 800;
   text-decoration: none;
+}
+
+.theme-toggle {
+  min-height: 40px;
+  flex: 0 0 auto;
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--hero-cyan);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--hero-cyan);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.theme-toggle:hover {
+  background: var(--hero-cyan);
+  color: var(--hero-bg);
 }
 
 .hero-nav-links {
@@ -672,6 +706,12 @@ a:focus-visible {
     width: 100%;
     justify-content: space-between;
     gap: 0.65rem;
+  }
+
+  .theme-toggle {
+    position: absolute;
+    top: 1rem;
+    right: 0;
   }
 
   .hero-nav-links a {
