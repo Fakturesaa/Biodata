@@ -1,82 +1,79 @@
-# Biodata Pribadi
+# Portofolio Pribadi
 
-Website biodata pribadi yang menampilkan profil, informasi diri, hobi, dan daftar proyek. Dibangun menggunakan React, TypeScript, dan Vite.
+Website portofolio satu halaman untuk memperkenalkan profil, kemampuan, proyek, dan informasi kontak. Dibangun dengan React, TypeScript, dan Vite.
 
-**Demo:** https://biodataa-fakturesa.vercel.app/
+**Demo:** [buka portofolio](https://biodataa-fakturesa.vercel.app/)
 
 ## Fitur
 
-- Tampilan profil dan deskripsi singkat
-- Informasi biodata pribadi
-- Daftar hobi
-- Daftar proyek beserta teknologi yang digunakan
-- Tampilan responsif untuk berbagai ukuran layar
+- Hero profil dengan navigasi ke setiap bagian halaman
+- Bagian Tentang saya dan kelompok skill
+- Galeri proyek dengan filter teknologi dan detail proyek
+- Tombol tema gelap dan terang
+- Bagian kontak dengan email serta tautan sosial
+- Layout responsif untuk ponsel, tablet, dan desktop
+- Seluruh isi halaman dikelola dari `src/data/data.ts`
 
-## Teknologi
+## Screenshot
 
-- React 19
-- TypeScript
-- Vite
-- CSS
-- Oxlint
+Simpan tangkapan layar terbaru dari halaman portofolio di `public/image/portfolio-preview.webp`, lalu tambahkan ke bagian ini:
+
+```md
+![Screenshot portofolio](public/image/portfolio-preview.webp)
+```
+
+Ambil screenshot setelah halaman demo menampilkan versi terbaru. Gunakan format WebP dan pastikan ukurannya tidak lebih dari 300 KB.
 
 ## Persyaratan
 
-Pastikan perangkat sudah memiliki:
+- Node.js dan npm
 
-- Node.js versi 18 atau yang lebih baru
-- npm
+## Instalasi dan menjalankan aplikasi
 
-## Instalasi
-
-1. Masuk ke folder proyek:
-
-```bash
-cd "Biodata"
-```
-
-2. Instal seluruh dependensi:
+Jalankan perintah berikut dari folder proyek:
 
 ```bash
 npm install
-```
-
-3. Jalankan aplikasi dalam mode development:
-
-```bash
 npm run dev
 ```
 
-4. Buka alamat yang ditampilkan oleh Vite pada terminal, biasanya:
+Buka alamat lokal yang ditampilkan Vite di terminal, biasanya `http://localhost:5173`.
 
-```text
-http://localhost:5173
-```
-
-## Perintah yang Tersedia
+## Perintah yang tersedia
 
 | Perintah | Fungsi |
-|---|---|
-| `npm run dev` | Menjalankan server development |
-| `npm run build` | Membuat versi produksi |
-| `npm run preview` | Menjalankan hasil build secara lokal |
+| --- | --- |
+| `npm run dev` | Menjalankan server pengembangan |
+| `npm run build` | Membuat versi produksi di `dist/` |
+| `npm run preview` | Menampilkan versi hasil build secara lokal |
 | `npm run lint` | Memeriksa kode dengan Oxlint |
 
-## Struktur Folder
+## Struktur proyek
 
 ```text
+public/
+└── image/                 # Foto profil dan gambar proyek WebP
 src/
-├── assets/          # Gambar profil dan proyek
-├── components/      # Komponen React untuk setiap bagian
-│   ├── BiodataCard.tsx
-│   ├── HobbyCard.tsx
+├── components/
+│   ├── AboutSection.tsx
+│   ├── ContactSection.tsx
 │   ├── ProfileCard.tsx
-│   └── ProjectCard.tsx
-├── App.tsx          # Komponen utama
-├── App.css          # Gaya utama aplikasi
-├── index.css        # Gaya global
-└── main.jsx         # Entry point aplikasi
+│   ├── ProjectGallery.tsx
+│   └── SkillsSection.tsx
+├── data/
+│   └── data.ts            # Sumber seluruh konten halaman
+├── App.tsx                # Menyusun bagian halaman dan tema
+├── App.css                # Tampilan dan layout responsif
+├── index.css              # Reset gaya global
+└── main.jsx               # Entry point React dan Vite
 ```
+
+## Deploy
+
+Proyek ini dapat di-deploy ke Vercel atau Netlify. Hubungkan repository GitHub, lalu gunakan pengaturan build berikut:
+
+- Build command: `npm run build`
+- Output directory: `dist`
 
 ## Lisensi
 
