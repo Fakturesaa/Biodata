@@ -94,4 +94,16 @@ export const portfolioData = {
       },
     ],
   },
+  contact: {
+    eyebrow: "Tetap terhubung",
+    title: "Mari berdiskusi tentang ide berikutnya",
+    introduction:
+      "Punya pertanyaan atau ingin bekerja sama? Silakan hubungi saya lewat email atau akun sosial.",
+    emailLabel: "Email saya",
+    emailAddress: "fakturesaa@gmail.com",
+    githubLabel: "GitHub",
+    githubUrl: "",
+    instagramLabel: "Instagram",
+    instagramUrl: "",
+  },
 } as const;
