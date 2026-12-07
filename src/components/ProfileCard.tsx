@@ -1,7 +1,15 @@
 import { portfolioData } from "../data/data";
 
-function ProfileCard() {
+type Theme = "dark" | "light";
+
+type ProfileCardProps = {
+  theme: Theme;
+  onToggleTheme: () => void;
+};
+
+function ProfileCard({ theme, onToggleTheme }: ProfileCardProps) {
   const { brand, navigation, hero } = portfolioData;
+  const themeLabels = portfolioData.themeToggle;
 
   return (
     <main className="portfolio-page">
@@ -18,6 +26,15 @@ function ProfileCard() {
               </a>
             ))}
           </div>
+
+          <button
+            className="theme-toggle"
+            type="button"
+            onClick={onToggleTheme}
+            aria-label={theme === "dark" ? themeLabels.useLight : themeLabels.useDark}
+          >
+            {theme === "dark" ? themeLabels.toLight : themeLabels.toDark}
+          </button>
         </nav>
 
         <div className="hero-content">

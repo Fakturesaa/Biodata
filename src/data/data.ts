@@ -20,6 +20,12 @@ export const portfolioData = {
       { label: "Hubungi saya", href: "#kontak", style: "secondary" },
     ],
   },
+  themeToggle: {
+    toLight: "Mode terang",
+    toDark: "Mode gelap",
+    useLight: "Ganti ke mode terang",
+    useDark: "Ganti ke mode gelap",
+  },
   about: {
     eyebrow: "Kenali saya",
     title: "Tentang saya",
