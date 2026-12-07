@@ -31,4 +31,22 @@ export const portfolioData = {
     imageAlt: "Foto Anif untuk bagian tentang saya",
     linkLabel: "Kembali ke beranda",
   },
+  skills: {
+    eyebrow: "Kemampuan",
+    title: "Skill yang sedang saya kembangkan",
+    groups: [
+      {
+        title: "Frontend",
+        skills: ["HTML", "CSS", "JavaScript", "React", "TypeScript"],
+      },
+      {
+        title: "Backend & data",
+        skills: ["Laravel", "MySQL"],
+      },
+      {
+        title: "Tools",
+        skills: ["Vite", "Git", "GitHub", "Figma"],
+      },
+    ],
+  },
 } as const;
