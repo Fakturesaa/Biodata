@@ -3,7 +3,10 @@ import { portfolioData } from "../data/data";
 
 function ProjectGallery() {
   const { projects } = portfolioData;
-  const [activeTechnology, setActiveTechnology] = useState(projects.allTechnologies);
+  type TechnologyFilter =
+    | typeof projects.allTechnologies
+    | (typeof projects.items)[number]["technologies"][number];
+  const [activeTechnology, setActiveTechnology] = useState<TechnologyFilter>(projects.allTechnologies);
   const [selectedProject, setSelectedProject] = useState<(typeof projects.items)[number] | null>(null);
 
   const technologyOptions = [
@@ -15,7 +18,7 @@ function ProjectGallery() {
     activeTechnology === projects.allTechnologies
       ? projects.items
       : projects.items.filter((project) =>
-          project.technologies.includes(activeTechnology),
+          (project.technologies as readonly string[]).includes(activeTechnology),
         );
 
   useEffect(() => {
