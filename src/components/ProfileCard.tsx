@@ -42,7 +42,7 @@ function ProfileCard({ theme, onToggleTheme }: ProfileCardProps) {
             <p className="hero-availability"><span aria-hidden="true" />{hero.availability}</p>
             <h1>
               {hero.headline.map((line) => (
-                <span className={"accent" in line && line.accent ? "hero-headline-accent" : undefined} key={line.text}>
+                <span className={line.accent ? "hero-headline-accent" : undefined} key={line.text}>
                   {line.text}
                 </span>
               ))}
