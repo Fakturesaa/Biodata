@@ -16,6 +16,7 @@
   --hero-cyan: #00e5ef;
   --hero-panel: #303846;
   --hero-grid-line: rgb(0 229 239 / 5%);
+  --skill-chip-border: rgb(255 255 255 / 12%);
   --page-grid: linear-gradient(var(--hero-grid-line) 1px, transparent 1px),
     linear-gradient(90deg, var(--hero-grid-line) 1px, transparent 1px);
   --page-grid-size: 64px 64px;
@@ -30,6 +31,7 @@
   --hero-cyan: #007b87;
   --hero-panel: #e3e9f1;
   --hero-grid-line: rgb(0 123 135 / 7%);
+  --skill-chip-border: rgb(23 33 45 / 18%);
   --page-grid: linear-gradient(var(--hero-grid-line) 1px, transparent 1px),
     linear-gradient(90deg, var(--hero-grid-line) 1px, transparent 1px);
   --contact-card: #eaf0f7;
@@ -383,11 +385,19 @@ button:focus-visible {
 }
 
 .skill-list li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
   padding: 0.35rem 0.7rem;
-  border: 1px solid rgb(255 255 255 / 12%);
+  border: 1px solid var(--skill-chip-border);
   border-radius: 999px;
   color: var(--hero-muted);
   font-size: 0.82rem;
+}
+
+.skill-list li i {
+  font-size: 1.2rem;
+  line-height: 1;
 }
 
 .project-gallery {

@@ -20,7 +20,10 @@ function SkillsSection() {
               <h3>{group.title}</h3>
               <ul className="skill-list">
                 {group.skills.map((skill) => (
-                  <li key={skill}>{skill}</li>
+                  <li key={skill.name}>
+                    <i className={skill.icon} aria-hidden="true" />
+                    <span>{skill.name}</span>
+                  </li>
                 ))}
               </ul>
             </article>
