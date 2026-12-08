@@ -50,15 +50,29 @@ export const portfolioData = {
     groups: [
       {
         title: "Frontend",
-        skills: ["HTML", "CSS", "JavaScript", "React", "TypeScript"],
+        skills: [
+          { name: "HTML", icon: "devicon-html5-plain colored" },
+          { name: "CSS", icon: "devicon-css3-plain colored" },
+          { name: "JavaScript", icon: "devicon-javascript-plain colored" },
+          { name: "React", icon: "devicon-react-original colored" },
+          { name: "TypeScript", icon: "devicon-typescript-plain colored" },
+        ],
       },
       {
         title: "Backend & data",
-        skills: ["Laravel", "MySQL"],
+        skills: [
+          { name: "Laravel", icon: "devicon-laravel-original colored" },
+          { name: "MySQL", icon: "devicon-mysql-original colored" },
+        ],
       },
       {
         title: "Tools",
-        skills: ["Vite", "Git", "GitHub", "Figma"],
+        skills: [
+          { name: "Vite", icon: "devicon-vitejs-plain colored" },
+          { name: "Git", icon: "devicon-git-plain colored" },
+          { name: "GitHub", icon: "devicon-github-original" },
+          { name: "Figma", icon: "devicon-figma-plain colored" },
+        ],
       },
     ],
   },
