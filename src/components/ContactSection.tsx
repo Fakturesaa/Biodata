@@ -12,7 +12,7 @@ function ContactSection() {
           </h2>
 
           <div className="contact-profile-row">
-            <img src={hero.image} alt={hero.imageAlt} />
+            <img src={hero.image} alt={hero.imageAlt} loading="lazy" decoding="async" />
             <div>
               <h3>{contact.name}</h3>
               <p>{contact.role}</p>
