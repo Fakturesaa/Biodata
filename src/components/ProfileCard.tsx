@@ -8,13 +8,13 @@ type ProfileCardProps = {
 };
 
 function ProfileCard({ theme, onToggleTheme }: ProfileCardProps) {
-  const { brand, navigation, hero } = portfolioData;
+  const { brand, navigation, navigationLabel, hero } = portfolioData;
   const themeLabels = portfolioData.themeToggle;
 
   return (
     <main className="portfolio-page">
       <section className="hero-section" id="beranda">
-        <nav className="hero-nav" aria-label="Navigasi utama">
+        <nav className="hero-nav" aria-label={navigationLabel}>
           <a className="hero-brand" href="#beranda">
             {brand}
           </a>
@@ -39,30 +39,30 @@ function ProfileCard({ theme, onToggleTheme }: ProfileCardProps) {
 
         <div className="hero-content">
           <div className="hero-copy">
-            <p className="hero-greeting">{hero.greeting}</p>
-            <h1>{hero.name}</h1>
-            <p className="hero-role">
-              Dan saya <span>{hero.role}</span>
-            </p>
-            <p className="hero-introduction">{hero.introduction}</p>
-
-            <div className="hero-actions">
-              {hero.actions.map((action) => (
-                <a
-                  className={`hero-button hero-button-${action.style}`}
-                  href={action.href}
-                  key={action.href}
-                >
-                  {action.label}
-                </a>
+            <p className="hero-availability"><span aria-hidden="true" />{hero.availability}</p>
+            <h1>
+              {hero.headline.map((line) => (
+                <span className={line.accent ? "hero-headline-accent" : undefined} key={line.text}>
+                  {line.text}
+                </span>
               ))}
-            </div>
+            </h1>
+            <p className="hero-introduction">{hero.introduction}</p>
           </div>
 
-          <div className="hero-portrait-frame">
-            <img className="hero-portrait" src={hero.image} alt={hero.imageAlt} />
-          </div>
+          <dl className="hero-metadata">
+            {hero.metadata.map((item) => (
+              <div key={item.label}>
+                <dt>{item.label}</dt>
+                <dd>{item.value}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
+
+        <a className="hero-scroll" href="#tentang">
+          {hero.scrollLabel}
+        </a>
       </section>
     </main>
   );
