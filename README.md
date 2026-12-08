@@ -16,8 +16,6 @@ Website portofolio satu halaman untuk memperkenalkan profil, kemampuan, proyek, 
 
 ## Screenshot
 
-Simpan tangkapan layar terbaru dari halaman portofolio di `public/image/portfolio-preview.webp`, lalu tambahkan ke bagian ini:
-
 ```md
 ![Screenshot portofolio](public/image/portfolio-preview.webp)
 ```
