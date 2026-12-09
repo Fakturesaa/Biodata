@@ -1,5 +1,6 @@
 export const portfolioData = {
   brand: "Portfolio.",
+  brandCaption: "PORTOFOLIO · 2026",
   navigationLabel: "Navigasi utama",
   navigation: [
     { label: "Beranda", href: "#beranda" },
@@ -11,21 +12,22 @@ export const portfolioData = {
   hero: {
     image: "/image/foto.webp",
     imageAlt: "Foto profil Anif",
-    availability: "Tersedia untuk proyek baru, 2026",
+    availability: "Pelajar · Indonesia · Terbuka untuk proyek",
+    stamp: "WEB · FRONTEND · KREATIF",
+    monogram: "A",
+    contactLabel: "Hubungi saya",
+    contactHref: "#kontak",
     headline: [
-      { text: "Anif Fakturesa Ravael," },
-      { text: " suka bikin", accent: true },
-      { text: " hal-hal dari nol," },
-      { text: " belajar sambil jalan." },
+      { text: "Junior Web" },
+      { text: "Developer", accent: true },
     ],
+    sideHeadline: "Membangun dari rasa ingin tahu.",
     introduction:
-      "Web Developer yang fokus pada antarmuka cepat, rapi, dan enak dipakai. Dari rancangan sampai baris kode terakhir.",
-    metadata: [
-      { label: "Peran", value: "Junior Web Developer" },
-      { label: "Fokus", value: "Frontend & Backend" },
-      { label: "Berbasis di", value: "Indonesia" },
-    ],
-    scrollLabel: "Scroll",
+      "Saya belajar dan membangun pengalaman web yang rapi, responsif, serta mudah digunakan.",
+    author: "Anif Fakturesa Ravael",
+    focusLabel: "Fokus saat ini",
+    focusAreas: ["Frontend Development", "UI yang responsif", "Belajar teknologi baru"],
+    scrollLabel: "Gulir untuk menjelajah",
   },
   themeToggle: {
     toLight: "Mode terang",
