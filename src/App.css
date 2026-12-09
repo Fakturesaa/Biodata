@@ -721,7 +721,7 @@ button:focus-visible {
 
 .project-modal {
   position: relative;
-  width: min(100%, 650px);
+  width: min(100%, 760px);
   max-height: min(90svh, 800px);
   overflow: auto;
   border: 1px solid var(--skill-chip-border);
@@ -771,6 +771,47 @@ button:focus-visible {
 .project-modal-content h3 {
   margin: 1.4rem 0 0.75rem;
   font-size: 1rem;
+}
+
+.project-modal-summary,
+.project-modal-focus {
+  margin-top: 1.25rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--skill-chip-border);
+  border-radius: 10px;
+  background: var(--hero-panel);
+}
+
+.project-modal-label {
+  margin: 0 0 0.35rem;
+  color: var(--hero-muted);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.project-modal-role,
+.project-modal-focus p {
+  margin: 0;
+  line-height: 1.65;
+}
+
+.project-modal-focus h3,
+.project-modal-highlights h3 {
+  margin-top: 0;
+}
+
+.project-modal-highlights ul {
+  display: grid;
+  gap: 0.65rem;
+  margin: 0;
+  padding-left: 1.25rem;
+  color: var(--hero-muted);
+  line-height: 1.6;
+}
+
+.project-modal-highlights li::marker {
+  color: var(--hero-text);
 }
 
 .project-modal-links {

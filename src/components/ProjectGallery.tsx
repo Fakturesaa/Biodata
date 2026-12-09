@@ -135,6 +135,26 @@ function ProjectGallery() {
               <p className="gallery-card-category">{selectedProject.category}</p>
               <h2 id="project-modal-title">{selectedProject.title}</h2>
               <p className="gallery-card-description">{selectedProject.description}</p>
+
+              <div className="project-modal-summary">
+                <p className="project-modal-label">{projects.projectRoleLabel}</p>
+                <p className="project-modal-role">{selectedProject.role}</p>
+              </div>
+
+              <div className="project-modal-focus">
+                <h3>{projects.projectChallengeLabel}</h3>
+                <p>{selectedProject.focus}</p>
+              </div>
+
+              <div className="project-modal-highlights">
+                <h3>{projects.projectHighlightsLabel}</h3>
+                <ul>
+                  {selectedProject.highlights.map((highlight) => (
+                    <li key={highlight}>{highlight}</li>
+                  ))}
+                </ul>
+              </div>
+
               <h3>{projects.detailsHeading}</h3>
               <ul
                 className="gallery-tech-list"
@@ -151,7 +171,7 @@ function ProjectGallery() {
                   </a>
                 )}
                 {selectedProject.githubUrl && (
-                  <a href={selectedProject.githubUrl} target="_blank" rel="noreferrer">
+                  <a href={selectedProject.githubUrl} target="_blank" rel="noopener noreferrer">
                     {projects.githubLabel}
                   </a>
                 )}
