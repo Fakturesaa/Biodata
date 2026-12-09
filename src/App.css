@@ -2,38 +2,41 @@
 :root {
   color-scheme: dark;
   font-family: "DM Sans", Arial, sans-serif;
-  color: #f5f7fb;
-  background: #151a26;
+  color: var(--hero-text);
+  background: var(--hero-bg);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  --hero-bg: #151a26;
-  --hero-text: #f5f7fb;
-  --hero-muted: #c3c9d5;
-  --hero-cyan: #00e5ef;
-  --hero-panel: #303846;
-  --hero-grid-line: rgb(0 229 239 / 5%);
-  --skill-chip-border: rgb(255 255 255 / 12%);
-  --page-grid: linear-gradient(var(--hero-grid-line) 1px, transparent 1px),
-    linear-gradient(90deg, var(--hero-grid-line) 1px, transparent 1px);
-  --page-grid-size: 64px 64px;
-  --contact-card: #121823;
+  --hero-bg: #000000;
+  --hero-text: #ffffff;
+  --hero-muted: #b3b3b3;
+  --hero-cyan: #ffffff;
+  --hero-panel: #1f1f1f;
+  --hero-grid-line: rgb(255 255 255 / 8%);
+  --hero-glow-low: rgb(255 255 255 / 5%);
+  --hero-glow-medium: rgb(255 255 255 / 14%);
+  --hero-glow-high: rgb(255 255 255 / 24%);
+  --hero-border: rgb(255 255 255 / 18%);
+  --skill-chip-border: rgb(255 255 255 / 16%);
+  --contact-card: #101010;
 }
 
 :root[data-theme="light"] {
   color-scheme: light;
-  --hero-bg: #f3f6fb;
-  --hero-text: #17212d;
-  --hero-muted: #4d5a6b;
-  --hero-cyan: #007b87;
-  --hero-panel: #e3e9f1;
-  --hero-grid-line: rgb(0 123 135 / 7%);
-  --skill-chip-border: rgb(23 33 45 / 18%);
-  --page-grid: linear-gradient(var(--hero-grid-line) 1px, transparent 1px),
-    linear-gradient(90deg, var(--hero-grid-line) 1px, transparent 1px);
-  --contact-card: #eaf0f7;
+  --hero-bg: #ffffff;
+  --hero-text: #000000;
+  --hero-muted: #555555;
+  --hero-cyan: #000000;
+  --hero-panel: #f1f1f1;
+  --hero-grid-line: rgb(0 0 0 / 8%);
+  --hero-glow-low: rgb(0 0 0 / 4%);
+  --hero-glow-medium: rgb(0 0 0 / 12%);
+  --hero-glow-high: rgb(0 0 0 / 20%);
+  --hero-border: rgb(0 0 0 / 18%);
+  --skill-chip-border: rgb(0 0 0 / 16%);
+  --contact-card: #f5f5f5;
 }
 
 * {
@@ -85,10 +88,8 @@ button:focus-visible {
   flex-direction: column;
   overflow: hidden;
   background:
-    radial-gradient(ellipse at 72% 48%, rgb(0 229 239 / 8%), transparent 38%),
-    var(--page-grid),
+    radial-gradient(ellipse at 72% 48%, var(--hero-glow-low), transparent 38%),
     var(--hero-bg);
-  background-size: auto, var(--page-grid-size), auto;
 }
 
 .hero-nav {
@@ -196,13 +197,13 @@ button:focus-visible {
 
 .hero-contact-link:hover {
   transform: translateY(-2px);
-  box-shadow: 0 0 20px rgb(0 229 239 / 25%);
+  box-shadow: 0 0 20px var(--hero-glow-medium);
 }
 
 .hero-content {
   position: relative;
   display: flex;
-  width: min(100% - 4rem, 1600px);
+  width: min(100% - 4rem, 1200px);
   flex: 1;
   flex-direction: column;
   justify-content: space-between;
@@ -268,7 +269,7 @@ button:focus-visible {
   border: 1px solid var(--hero-cyan);
   border-radius: 50%;
   background: var(--hero-cyan);
-  box-shadow: 0 0 32px rgb(0 229 239 / 22%);
+  box-shadow: 0 0 32px var(--hero-glow-medium);
   color: var(--hero-bg);
   transform: rotate(8deg);
 }
@@ -414,7 +415,7 @@ button:focus-visible {
   border: 7px solid var(--hero-cyan);
   border-radius: 50%;
   background: var(--hero-bg);
-  box-shadow: 0 0 20px var(--hero-cyan), 0 0 58px rgb(0 229 239 / 22%);
+  box-shadow: 0 0 20px var(--hero-cyan), 0 0 58px var(--hero-glow-medium);
 }
 
 .about-photo-frame img {
@@ -469,7 +470,7 @@ button:focus-visible {
 
 .about-link:hover {
   background: var(--hero-cyan);
-  color: #10141e;
+  color: var(--hero-bg);
 }
 
 .skills-section {
@@ -512,7 +513,7 @@ button:focus-visible {
 .skill-card {
   min-height: 210px;
   padding: 1.35rem;
-  border: 1px solid rgb(255 255 255 / 7%);
+  border: 1px solid var(--skill-chip-border);
   border-radius: 12px;
   background: var(--hero-panel);
   box-shadow: 0 12px 28px rgb(0 0 0 / 12%);
@@ -597,7 +598,7 @@ button:focus-visible {
 .project-filter-button {
   min-height: 40px;
   padding: 0.4rem 0.95rem;
-  border: 1px solid rgb(255 255 255 / 18%);
+  border: 1px solid var(--hero-border);
   border-radius: 999px;
   background: transparent;
   color: var(--hero-text);
@@ -607,7 +608,7 @@ button:focus-visible {
 .project-filter-button[aria-pressed="true"] {
   border-color: var(--hero-cyan);
   background: var(--hero-cyan);
-  color: #10141e;
+  color: var(--hero-bg);
   font-weight: 700;
 }
 
@@ -620,7 +621,7 @@ button:focus-visible {
 .gallery-card {
   min-width: 0;
   overflow: hidden;
-  border: 1px solid rgb(255 255 255 / 8%);
+  border: 1px solid var(--skill-chip-border);
   border-radius: 12px;
   background: var(--hero-bg);
   transition: transform 180ms ease, box-shadow 180ms ease;
@@ -679,7 +680,7 @@ button:focus-visible {
 
 .gallery-tech-list li {
   padding: 0.25rem 0.6rem;
-  border: 1px solid rgb(255 255 255 / 14%);
+  border: 1px solid var(--skill-chip-border);
   border-radius: 999px;
   color: var(--hero-muted);
   font-size: 0.75rem;
@@ -700,7 +701,7 @@ button:focus-visible {
 
 .gallery-detail-button:hover {
   background: var(--hero-cyan);
-  color: #10141e;
+  color: var(--hero-bg);
 }
 
 .project-empty-message {
@@ -715,7 +716,7 @@ button:focus-visible {
   display: grid;
   place-items: center;
   padding: 1rem;
-  background: rgb(4 7 14 / 78%);
+  background: rgb(0 0 0 / 78%);
 }
 
 .project-modal {
@@ -723,7 +724,7 @@ button:focus-visible {
   width: min(100%, 650px);
   max-height: min(90svh, 800px);
   overflow: auto;
-  border: 1px solid rgb(255 255 255 / 12%);
+  border: 1px solid var(--skill-chip-border);
   border-radius: 14px;
   background: var(--hero-bg);
   box-shadow: 0 24px 80px rgb(0 0 0 / 38%);
@@ -747,7 +748,7 @@ button:focus-visible {
   height: 42px;
   border: 0;
   border-radius: 50%;
-  background: #151a26;
+  background: var(--hero-bg);
   color: white;
   font-size: 1.5rem;
   cursor: pointer;
@@ -791,7 +792,7 @@ button:focus-visible {
 
 .contact-panel {
   display: flex;
-  width: min(100%, 1600px);
+  width: min(100%, 1200px);
   min-height: clamp(560px, 86svh, 850px);
   align-items: center;
   margin: 0 auto;
@@ -799,28 +800,14 @@ button:focus-visible {
   border: 1px solid var(--hero-panel);
   border-radius: 14px;
   background-color: var(--contact-card);
-  background-image: var(--page-grid);
-  background-size: var(--page-grid-size);
-}
-
-.hero-section,
-.about-section,
-.skills-section,
-.project-gallery,
-.contact-section {
-  background-image: var(--page-grid);
-  background-size: var(--page-grid-size);
 }
 
 .hero-section {
-  background-image:
-    radial-gradient(ellipse at 72% 48%, rgb(0 229 239 / 5%), transparent 38%),
-    var(--page-grid);
-  background-size: auto, var(--page-grid-size);
+  background-image: radial-gradient(ellipse at 72% 48%, var(--hero-glow-low), transparent 38%);
 }
 
 .contact-inner {
-  width: min(100% - 3rem, 1320px);
+  width: min(100% - 3rem, 1000px);
   margin: 0 auto;
   padding: clamp(3rem, 7vw, 6rem) 0;
 }
@@ -883,7 +870,7 @@ button:focus-visible {
   flex: 0 0 auto;
   border-radius: 50%;
   background: var(--hero-cyan);
-  box-shadow: 0 0 12px rgb(0 229 239 / 45%);
+  box-shadow: 0 0 12px var(--hero-glow-high);
 }
 
 .contact-social-links {
@@ -912,7 +899,7 @@ button:focus-visible {
   border: 1px solid var(--hero-cyan);
   border-radius: 6px;
   background: var(--hero-cyan);
-  color: #10141e;
+  color: var(--hero-bg);
 }
 
 .contact-email-button svg {
@@ -1159,7 +1146,7 @@ button:focus-visible {
   top: 0;
   left: 0;
   width: 100%;
-  padding-inline: max(2rem, calc((100% - 1600px) / 2));
+  padding-inline: max(2rem, calc((100% - 1200px) / 2));
   background: var(--hero-bg);
 }
 

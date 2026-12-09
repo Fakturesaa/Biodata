@@ -1,5 +1,5 @@
 export const portfolioData = {
-  brand: "Portfolio.",
+  brand: "ANIF FAKTURESA RAVAEL.",
   brandCaption: "PORTOFOLIO · 2026",
   navigationLabel: "Navigasi utama",
   navigation: [
@@ -12,7 +12,7 @@ export const portfolioData = {
   hero: {
     image: "/image/foto.webp",
     imageAlt: "Foto profil Anif",
-    availability: "Pelajar · Indonesia · Terbuka untuk proyek",
+    availability: "Indonesia · Terbuka untuk proyek",
     stamp: "WEB · FRONTEND · KREATIF",
     monogram: "A",
     contactLabel: "Hubungi saya",
