@@ -76,26 +76,15 @@ function ProfileCard({ theme, onToggleTheme }: ProfileCardProps) {
           <span className="hero-monogram" aria-hidden="true">{hero.monogram}</span>
           <div className="hero-topline">
             <p className="hero-availability"><span aria-hidden="true" />{hero.availability}</p>
-         feat/hero-section
             <div className="hero-stamp">
               <span>{hero.stamp}</span>
               <strong aria-hidden="true">✳</strong>
             </div>
-
-            <h1>
-              {hero.headline.map((line) => (
-                <span className={"accent" in line && line.accent ? "hero-headline-accent" : undefined} key={line.text}>
-                  {line.text}
-                </span>
-              ))}
-            </h1>
-            <p className="hero-introduction">{hero.introduction}</p>
-         main
           </div>
 
           <h1 className="hero-title">
             {hero.headline.map((line) => (
-              <span className={line.accent ? "hero-headline-accent" : undefined} key={line.text}>
+              <span className={"accent" in line && line.accent ? "hero-headline-accent" : undefined} key={line.text}>
                 {line.text}
               </span>
             ))}
