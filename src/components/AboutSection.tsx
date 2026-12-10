@@ -6,11 +6,11 @@ function AboutSection() {
   return (
     <section className="about-section" id="tentang" aria-labelledby="about-title">
       <div className="about-inner">
-        <div className="about-photo-frame">
+        <div className="about-photo-frame" data-reveal>
           <img src={hero.image} alt={about.imageAlt} loading="lazy" />
         </div>
 
-        <div className="about-copy">
+        <div className="about-copy" data-reveal>
           <p className="about-eyebrow">{about.eyebrow}</p>
           <h2 id="about-title">{about.title}</h2>
           <p className="about-role">{about.role}</p>

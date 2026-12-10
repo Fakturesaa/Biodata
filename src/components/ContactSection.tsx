@@ -6,7 +6,7 @@ function ContactSection() {
   return (
     <section className="contact-section" id="kontak" aria-labelledby="contact-title">
       <div className="contact-panel">
-        <div className="contact-inner">
+        <div className="contact-inner" data-reveal>
           <h2 id="contact-title" className="contact-headline">
             {contact.headlineLead} <span>{contact.headlineAccent}</span>
           </h2>

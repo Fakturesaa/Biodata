@@ -1,4 +1,6 @@
 import { useEffect, useState } from "react";
+import Lenis from "lenis";
+import "lenis/dist/lenis.css";
 import "./App.css";
 import ProfileCard from "./components/ProfileCard";
 import AboutSection from "./components/AboutSection";
@@ -25,6 +27,47 @@ function App() {
             // The selected theme still works for this page view if storage is unavailable.
         }
     }, [theme]);
+
+    useEffect(() => {
+        const lenis = new Lenis({
+            autoRaf: true,
+            anchors: true,
+            lerp: 0.09,
+            prevent: (element) => element.closest(".project-modal") !== null,
+        });
+
+        return () => lenis.destroy();
+    }, []);
+
+    useEffect(() => {
+        const revealElements = document.querySelectorAll<HTMLElement>("[data-reveal]");
+        const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        if (!("IntersectionObserver" in window) || prefersReducedMotion) {
+            revealElements.forEach((element) => element.classList.add("is-visible"));
+            return;
+        }
+
+        document.documentElement.classList.add("motion-ready");
+        const observer = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("is-visible");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.08, rootMargin: "0px 0px -8% 0px" },
+        );
+
+        revealElements.forEach((element) => observer.observe(element));
+
+        return () => {
+            observer.disconnect();
+            document.documentElement.classList.remove("motion-ready");
+        };
+    }, []);
 
     function toggleTheme() {
         setTheme((currentTheme) => currentTheme === "dark" ? "light" : "dark");
