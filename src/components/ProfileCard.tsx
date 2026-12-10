@@ -1,4 +1,4 @@
-import { useState, type MouseEvent } from "react";
+import { useEffect, useState, type MouseEvent } from "react";
 import { portfolioData } from "../data/data";
 
 type Theme = "dark" | "light";
@@ -7,6 +7,42 @@ type ProfileCardProps = {
   theme: Theme;
   onToggleTheme: (event: MouseEvent<HTMLButtonElement>) => void;
 };
+
+function TypingText({ text }: { text: string }) {
+  const [typedText, setTypedText] = useState(() => {
+    if (typeof window === "undefined") {
+      return text;
+    }
+
+    return window.matchMedia("(prefers-reduced-motion: reduce)").matches ? text : "";
+  });
+
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      return;
+    }
+
+    let characterCount = 0;
+
+    const timer = window.setInterval(() => {
+      characterCount += 1;
+      setTypedText(text.slice(0, characterCount));
+
+      if (characterCount >= text.length) {
+        window.clearInterval(timer);
+      }
+    }, 110);
+
+    return () => window.clearInterval(timer);
+  }, [text]);
+
+  return (
+    <span className="hero-typing-visual" aria-hidden="true">
+      {typedText}
+      <span className="hero-typing-cursor" />
+    </span>
+  );
+}
 
 function ProfileCard({ theme, onToggleTheme }: ProfileCardProps) {
   const { brand, brandCaption, navigation, navigationLabel, hero } = portfolioData;
@@ -84,9 +120,14 @@ function ProfileCard({ theme, onToggleTheme }: ProfileCardProps) {
 
           <h1 className="hero-title hero-enter hero-enter-delay-2">
             {hero.headline.map((line) => (
-              <span className={"accent" in line && line.accent ? "hero-headline-accent" : undefined} key={line.text}>
-                {line.text}
-              </span>
+              "accent" in line && line.accent ? (
+                <span className="hero-headline-accent" key={line.text}>
+                  <span className="sr-only">{line.text}</span>
+                  <TypingText text={line.text} />
+                </span>
+              ) : (
+                <span key={line.text}>{line.text}</span>
+              )
             ))}
           </h1>
 
