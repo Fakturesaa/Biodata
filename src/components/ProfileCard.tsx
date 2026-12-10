@@ -23,14 +23,34 @@ function TypingText({ text }: { text: string }) {
     }
 
     let characterCount = 0;
+    let isDeleting = false;
+    let pauseTicks = 0;
 
     const timer = window.setInterval(() => {
-      characterCount += 1;
-      setTypedText(text.slice(0, characterCount));
-
-      if (characterCount >= text.length) {
-        window.clearInterval(timer);
+      if (pauseTicks > 0) {
+        pauseTicks -= 1;
+        return;
       }
+
+      if (isDeleting) {
+        characterCount -= 1;
+        setTypedText(text.slice(0, characterCount));
+
+        if (characterCount === 0) {
+          isDeleting = false;
+          pauseTicks = 5;
+        }
+        return;
+      }
+
+      if (characterCount < text.length) {
+        characterCount += 1;
+        setTypedText(text.slice(0, characterCount));
+        return;
+      }
+
+      isDeleting = true;
+      pauseTicks = 14;
     }, 110);
 
     return () => window.clearInterval(timer);
