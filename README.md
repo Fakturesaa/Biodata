@@ -16,9 +16,9 @@ Website portofolio satu halaman untuk memperkenalkan profil, kemampuan, proyek, 
 
 ## Screenshot
 
-![Tampilan halaman beranda portofolio](public/image/portfolio-project.webp)
+![Tampilan halaman beranda portofolio](public/image/portfolio-preview.png)
 
-Ambil screenshot setelah halaman demo menampilkan versi terbaru. Gunakan format WebP dan pastikan ukurannya tidak lebih dari 300 KB.
+Screenshot dibuat dari halaman beranda versi terbaru dalam format PNG.
 
 ## Persyaratan
 
