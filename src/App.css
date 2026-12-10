@@ -15,6 +15,8 @@
   --hero-cyan: #ffffff;
   --hero-gold: #e3bf62;
   --hero-gold-wash: rgb(227 191 98 / 12%);
+  --nav-glass-bg: rgb(18 18 18 / 64%);
+  --nav-glass-border: rgb(255 255 255 / 22%);
   --hero-panel: #1f1f1f;
   --hero-grid-line: rgb(255 255 255 / 8%);
   --hero-glow-low: rgb(255 255 255 / 5%);
@@ -33,6 +35,8 @@
   --hero-cyan: #000000;
   --hero-gold: #806018;
   --hero-gold-wash: rgb(128 96 24 / 10%);
+  --nav-glass-bg: rgb(255 255 255 / 64%);
+  --nav-glass-border: rgb(0 0 0 / 16%);
   --hero-panel: #f1f1f1;
   --hero-grid-line: rgb(0 0 0 / 8%);
   --hero-glow-low: rgb(0 0 0 / 4%);
@@ -1555,15 +1559,23 @@ html.motion-ready [data-reveal].is-visible {
 .hero-nav {
   position: fixed;
   z-index: 10;
-  top: 0;
-  left: 0;
-  width: 100%;
-  padding-inline: max(2rem, calc((100% - 1200px) / 2));
-  background: var(--hero-bg);
+  top: 0.85rem;
+  left: 50%;
+  width: min(calc(100% - 2rem), 1200px);
+  min-height: 76px;
+  margin: 0;
+  padding-inline: clamp(1rem, 3vw, 2rem);
+  border: 1px solid var(--nav-glass-border);
+  border-radius: 16px;
+  background: var(--nav-glass-bg);
+  box-shadow: 0 18px 44px rgb(0 0 0 / 22%), inset 0 1px 0 var(--nav-glass-border);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  backdrop-filter: blur(22px) saturate(160%);
+  transform: translateX(-50%);
 }
 
 .hero-section {
-  padding-top: 76px;
+  padding-top: 100px;
 }
 
 .hero-mobile-menu {
@@ -1577,16 +1589,20 @@ html.motion-ready [data-reveal].is-visible {
 @media (max-width: 800px) {
   .hero-nav {
     display: flex;
-    width: 100%;
-    min-height: 68px;
+    top: 0.6rem;
+    left: 50%;
+    width: calc(100% - 1.25rem);
+    min-height: 62px;
     grid-template-columns: none;
     gap: 0.75rem;
     margin: 0;
-    padding: 0.75rem 1rem;
+    padding: 0.45rem 0.7rem;
+    border-radius: 14px;
+    transform: translateX(-50%);
   }
 
   .hero-section {
-    padding-top: 68px;
+    padding-top: 84px;
   }
 
   .hero-nav-actions {
@@ -1596,16 +1612,19 @@ html.motion-ready [data-reveal].is-visible {
 
   .hero-mobile-menu {
     position: absolute;
-    top: 100%;
+    top: calc(100% + 0.5rem);
     right: 0;
     left: 0;
     display: none;
     flex-direction: column;
     gap: 1rem;
-    padding: 1rem;
-    border-bottom: 1px solid var(--hero-grid-line);
-    background: var(--hero-bg);
+    padding: 0.75rem 0.9rem;
+    border: 1px solid var(--nav-glass-border);
+    border-radius: 12px;
+    background: var(--nav-glass-bg);
     box-shadow: 0 14px 24px rgb(0 0 0 / 16%);
+    -webkit-backdrop-filter: blur(22px) saturate(160%);
+    backdrop-filter: blur(22px) saturate(160%);
   }
 
   .hero-mobile-menu.is-open {
