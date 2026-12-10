@@ -63,6 +63,7 @@ export const portfolioData = {
       {
         title: "Backend & data",
         skills: [
+          { name: "PHP", icon: "devicon-php-plain colored" },
           { name: "Laravel", icon: "devicon-laravel-original colored" },
           { name: "MySQL", icon: "devicon-mysql-original colored" },
         ],
