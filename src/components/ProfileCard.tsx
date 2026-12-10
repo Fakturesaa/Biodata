@@ -1,11 +1,11 @@
-import { useState } from "react";
+import { useState, type MouseEvent } from "react";
 import { portfolioData } from "../data/data";
 
 type Theme = "dark" | "light";
 
 type ProfileCardProps = {
   theme: Theme;
-  onToggleTheme: () => void;
+  onToggleTheme: (event: MouseEvent<HTMLButtonElement>) => void;
 };
 
 function ProfileCard({ theme, onToggleTheme }: ProfileCardProps) {

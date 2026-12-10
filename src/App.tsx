@@ -1,4 +1,6 @@
 import { useEffect, useState } from "react";
+import type { MouseEvent } from "react";
+import { flushSync } from "react-dom";
 import Lenis from "lenis";
 import "lenis/dist/lenis.css";
 import "./App.css";
@@ -69,8 +71,29 @@ function App() {
         };
     }, []);
 
-    function toggleTheme() {
-        setTheme((currentTheme) => currentTheme === "dark" ? "light" : "dark");
+    function toggleTheme(event: MouseEvent<HTMLButtonElement>) {
+        const nextTheme = theme === "dark" ? "light" : "dark";
+        const buttonBounds = event.currentTarget.getBoundingClientRect();
+        const root = document.documentElement;
+        const transitionDocument = document as Document & {
+            startViewTransition?: (update: () => void) => unknown;
+        };
+
+        root.style.setProperty("--theme-transition-x", `${buttonBounds.left + buttonBounds.width / 2}px`);
+        root.style.setProperty("--theme-transition-y", `${buttonBounds.top + buttonBounds.height / 2}px`);
+
+        if (
+            window.matchMedia("(prefers-reduced-motion: reduce)").matches
+            || !transitionDocument.startViewTransition
+        ) {
+            setTheme(nextTheme);
+            return;
+        }
+
+        transitionDocument.startViewTransition(() => {
+            flushSync(() => setTheme(nextTheme));
+            root.dataset.theme = nextTheme;
+        });
     }
 
     return (
