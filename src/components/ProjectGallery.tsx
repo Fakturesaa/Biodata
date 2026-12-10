@@ -39,13 +39,14 @@ function ProjectGallery() {
   return (
     <section className="project-gallery" id="proyek" aria-labelledby="projects-title">
       <div className="project-gallery-inner">
-        <header className="project-gallery-heading">
+        <header className="project-gallery-heading" data-reveal>
           <p className="project-gallery-eyebrow">{projects.eyebrow}</p>
           <h2 id="projects-title">{projects.title}</h2>
         </header>
 
         <div
           className="project-filter-list"
+          data-reveal
           role="group"
           aria-label={projects.technologiesLabel}
         >
@@ -63,7 +64,7 @@ function ProjectGallery() {
         </div>
 
         {visibleProjects.length > 0 ? (
-        <div className="project-gallery-grid">
+        <div className="project-gallery-grid" data-reveal>
           {visibleProjects.map((project) => (
             <article className="gallery-card" key={project.title}>
               <img
@@ -113,7 +114,7 @@ function ProjectGallery() {
           }}
         >
           <section
-            className="project-modal"
+            className="project-modal project-modal-enter"
             role="dialog"
             aria-modal="true"
             aria-labelledby="project-modal-title"

@@ -74,7 +74,7 @@ function ProfileCard({ theme, onToggleTheme }: ProfileCardProps) {
       <section className="hero-section" id="beranda">
         <div className="hero-content">
           <span className="hero-monogram" aria-hidden="true">{hero.monogram}</span>
-          <div className="hero-topline">
+          <div className="hero-topline hero-enter hero-enter-delay-1">
             <p className="hero-availability"><span aria-hidden="true" />{hero.availability}</p>
             <div className="hero-stamp">
               <span>{hero.stamp}</span>
@@ -82,7 +82,7 @@ function ProfileCard({ theme, onToggleTheme }: ProfileCardProps) {
             </div>
           </div>
 
-          <h1 className="hero-title">
+          <h1 className="hero-title hero-enter hero-enter-delay-2">
             {hero.headline.map((line) => (
               <span className={"accent" in line && line.accent ? "hero-headline-accent" : undefined} key={line.text}>
                 {line.text}
@@ -90,13 +90,13 @@ function ProfileCard({ theme, onToggleTheme }: ProfileCardProps) {
             ))}
           </h1>
 
-          <div className="hero-byline">
+          <div className="hero-byline hero-enter hero-enter-delay-3">
             <span>{hero.author}</span>
             <span className="hero-byline-rule" aria-hidden="true" />
             <p>{hero.sideHeadline}</p>
           </div>
 
-          <div className="hero-bottom-grid">
+          <div className="hero-bottom-grid hero-enter hero-enter-delay-4">
             <div className="hero-focus">
               <p>{hero.focusLabel}</p>
               <ul>
