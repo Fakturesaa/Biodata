@@ -336,6 +336,36 @@ button:focus-visible {
   color: var(--hero-gold);
 }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.hero-typing-visual {
+  white-space: nowrap;
+}
+
+.hero-typing-cursor {
+  display: inline-block;
+  width: 0.065em;
+  height: 0.78em;
+  margin-left: 0.09em;
+  background: currentColor;
+  vertical-align: -0.02em;
+  animation: hero-typing-blink 750ms steps(2, start) infinite;
+}
+
+@keyframes hero-typing-blink {
+  to {
+    opacity: 0;
+  }
+}
+
 .hero-byline {
   position: relative;
   z-index: 1;
