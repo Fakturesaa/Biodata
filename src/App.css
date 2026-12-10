@@ -13,6 +13,8 @@
   --hero-text: #ffffff;
   --hero-muted: #b3b3b3;
   --hero-cyan: #ffffff;
+  --hero-gold: #e3bf62;
+  --hero-gold-wash: rgb(227 191 98 / 12%);
   --hero-panel: #1f1f1f;
   --hero-grid-line: rgb(255 255 255 / 8%);
   --hero-glow-low: rgb(255 255 255 / 5%);
@@ -29,6 +31,8 @@
   --hero-text: #000000;
   --hero-muted: #555555;
   --hero-cyan: #000000;
+  --hero-gold: #806018;
+  --hero-gold-wash: rgb(128 96 24 / 10%);
   --hero-panel: #f1f1f1;
   --hero-grid-line: rgb(0 0 0 / 8%);
   --hero-glow-low: rgb(0 0 0 / 4%);
@@ -67,12 +71,12 @@ a {
 }
 
 a:focus-visible {
-  outline: 3px solid var(--hero-cyan);
+  outline: 3px solid var(--hero-gold);
   outline-offset: 4px;
 }
 
 button:focus-visible {
-  outline: 3px solid var(--hero-cyan);
+  outline: 3px solid var(--hero-gold);
   outline-offset: 4px;
 }
 
@@ -251,8 +255,8 @@ button:focus-visible {
   height: 9px;
   flex: 0 0 auto;
   border-radius: 50%;
-  background: var(--hero-cyan);
-  box-shadow: 0 0 12px var(--hero-cyan);
+  background: var(--hero-gold);
+  box-shadow: 0 0 12px var(--hero-gold-wash);
 }
 
 .hero-stamp {
@@ -266,10 +270,10 @@ button:focus-visible {
   place-items: center;
   align-content: center;
   gap: 0.3rem;
-  border: 1px solid var(--hero-cyan);
+  border: 1px solid var(--hero-gold);
   border-radius: 50%;
-  background: var(--hero-cyan);
-  box-shadow: 0 0 32px var(--hero-glow-medium);
+  background: var(--hero-gold);
+  box-shadow: 0 0 32px var(--hero-gold-wash);
   color: var(--hero-bg);
   transform: rotate(8deg);
 }
@@ -302,7 +306,7 @@ button:focus-visible {
 }
 
 .hero-headline-accent {
-  color: var(--hero-cyan);
+  color: var(--hero-gold);
 }
 
 .hero-byline {
@@ -318,7 +322,7 @@ button:focus-visible {
 }
 
 .hero-byline > span:first-child {
-  color: var(--hero-cyan);
+  color: var(--hero-gold);
   font-size: 0.72rem;
   letter-spacing: 0.22em;
   text-transform: uppercase;
@@ -374,7 +378,7 @@ button:focus-visible {
   max-width: 480px;
   margin: 0;
   padding-left: clamp(1rem, 2vw, 2rem);
-  border-left: 1px solid var(--hero-cyan);
+  border-left: 1px solid var(--hero-gold);
   color: var(--hero-muted);
   font-size: clamp(0.95rem, 1.2vw, 1.1rem);
   line-height: 1.7;
@@ -385,7 +389,7 @@ button:focus-visible {
   width: min(100% - 2rem, 520px);
   margin: 0 auto 2rem;
   padding: 0.35rem 0 0.35rem 0.8rem;
-  border-left: 1px solid var(--hero-cyan);
+  border-left: 1px solid var(--hero-gold);
   color: var(--hero-muted);
   font-size: 0.68rem;
   letter-spacing: 0.1em;
@@ -422,7 +426,7 @@ button:focus-visible {
   position: relative;
   z-index: 1;
   margin: 0 0 0.7rem;
-  color: var(--hero-muted);
+  color: var(--hero-gold);
   font-size: 0.74rem;
   font-weight: 600;
   letter-spacing: 0.18em;
@@ -536,7 +540,7 @@ button:focus-visible {
   width: 0.45rem;
   height: 0.45rem;
   border-radius: 50%;
-  background: var(--hero-text);
+  background: var(--hero-gold);
   content: "";
 }
 
@@ -561,7 +565,7 @@ button:focus-visible {
 
 .about-story-index {
   padding-top: 0.25rem;
-  color: var(--hero-muted);
+  color: var(--hero-gold);
   font-size: 0.7rem;
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.12em;
@@ -590,9 +594,9 @@ button:focus-visible {
   justify-content: space-between;
   gap: 1.5rem;
   padding: 0.7rem 1rem;
-  border: 1px solid var(--hero-cyan);
+  border: 1px solid var(--hero-gold);
   border-radius: 999px;
-  color: var(--hero-cyan);
+  color: var(--hero-gold);
   font-size: 0.78rem;
   font-weight: 700;
   text-decoration: none;
@@ -601,7 +605,7 @@ button:focus-visible {
 
 .about-link:hover {
   transform: translateY(-2px);
-  background: var(--hero-cyan);
+  background: var(--hero-gold);
   color: var(--hero-bg);
 }
 
@@ -639,7 +643,7 @@ button:focus-visible {
 
 .skills-eyebrow {
   margin: 0 0 0.5rem;
-  color: var(--hero-cyan);
+  color: var(--hero-gold);
   font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -675,7 +679,7 @@ button:focus-visible {
 }
 
 .skill-number {
-  color: var(--hero-cyan);
+  color: var(--hero-gold);
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -728,7 +732,7 @@ button:focus-visible {
 
 .project-gallery-eyebrow {
   margin: 0 0 0.5rem;
-  color: var(--hero-cyan);
+  color: var(--hero-gold);
   font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -766,9 +770,9 @@ button:focus-visible {
 }
 
 .project-filter-button[aria-pressed="true"] {
-  border-color: var(--hero-cyan);
-  background: var(--hero-cyan);
-  color: var(--hero-bg);
+  border-color: var(--hero-gold);
+  background: var(--hero-gold-wash);
+  color: var(--hero-gold);
   font-weight: 700;
 }
 
@@ -810,7 +814,7 @@ button:focus-visible {
 
 .gallery-card-category {
   margin: 0 0 0.3rem;
-  color: var(--hero-cyan);
+  color: var(--hero-gold);
   font-size: 0.74rem;
   font-weight: 700;
   letter-spacing: 0.09em;
@@ -850,17 +854,17 @@ button:focus-visible {
   min-height: 40px;
   margin-top: 1rem;
   padding: 0.4rem 0.9rem;
-  border: 1px solid var(--hero-cyan);
+  border: 1px solid var(--hero-gold);
   border-radius: 7px;
   background: transparent;
-  color: var(--hero-cyan);
+  color: var(--hero-gold);
   font-size: 0.85rem;
   font-weight: 700;
   cursor: pointer;
 }
 
 .gallery-detail-button:hover {
-  background: var(--hero-cyan);
+  background: var(--hero-gold);
   color: var(--hero-bg);
 }
 
@@ -987,7 +991,7 @@ button:focus-visible {
 }
 
 .project-modal-links a {
-  color: var(--hero-cyan);
+  color: var(--hero-gold);
   font-weight: 700;
   transition: opacity 160ms ease, transform 160ms ease;
 }
@@ -1081,8 +1085,8 @@ button:focus-visible {
   height: 10px;
   flex: 0 0 auto;
   border-radius: 50%;
-  background: var(--hero-cyan);
-  box-shadow: 0 0 12px var(--hero-glow-high);
+  background: var(--hero-gold);
+  box-shadow: 0 0 12px var(--hero-gold-wash);
 }
 
 .contact-social-links {
@@ -1108,9 +1112,9 @@ button:focus-visible {
 .contact-email-button {
   gap: 0.65rem;
   padding: 0.7rem 1.1rem;
-  border: 1px solid var(--hero-cyan);
+  border: 1px solid var(--hero-gold);
   border-radius: 6px;
-  background: var(--hero-cyan);
+  background: var(--hero-gold);
   color: var(--hero-bg);
 }
 
@@ -1130,8 +1134,8 @@ button:focus-visible {
 }
 
 .contact-social-icon:hover {
-  border-color: var(--hero-cyan);
-  color: var(--hero-cyan);
+  border-color: var(--hero-gold);
+  color: var(--hero-gold);
 }
 
 .contact-social-icon svg {
