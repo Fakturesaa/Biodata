@@ -1,28 +1,15 @@
 import { portfolioData } from "../data/data";
+import ContactParticleEffect from "./ContactParticleEffect";
 
 function ContactSection() {
-  const { contact, hero } = portfolioData;
+  const { contact } = portfolioData;
 
   return (
     <section className="contact-section" id="kontak" aria-labelledby="contact-title">
-      <div className="contact-panel">
-        <div className="contact-inner" data-reveal>
-          <h2 id="contact-title" className="contact-headline">
-            {contact.headlineLead} <span>{contact.headlineAccent}</span>
-          </h2>
-
-          <div className="contact-profile-row">
-            <img src={hero.image} alt={hero.imageAlt} loading="lazy" decoding="async" />
-            <div>
-              <h3>{contact.name}</h3>
-              <p>{contact.role}</p>
-            </div>
-          </div>
-
-          <p className="contact-status">
-            <span aria-hidden="true" />
-            {contact.status}
-          </p>
+      <div className="contact-panel" data-reveal>
+        <div className="contact-inner">
+          <h2 id="contact-title" className="contact-headline">{contact.sectionTitle}</h2>
+          <ContactParticleEffect maskSrc={contact.particleMask} />
 
           <div className="contact-social-links">
             <a
