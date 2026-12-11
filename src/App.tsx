@@ -7,6 +7,7 @@ import "./App.css";
 import ProfileCard from "./components/ProfileCard";
 import AboutSection from "./components/AboutSection";
 import SkillsSection from "./components/SkillsSection";
+import HobbiesSection from "./components/HobbiesSection";
 import ProjectGallery from "./components/ProjectGallery";
 import ContactSection from "./components/ContactSection";
 
@@ -101,6 +102,7 @@ function App() {
             <ProfileCard theme={theme} onToggleTheme={toggleTheme} />
             <AboutSection />
             <SkillsSection />
+            <HobbiesSection />
             <ProjectGallery />
             <ContactSection />
         </>

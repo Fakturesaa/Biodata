@@ -13,14 +13,16 @@ function SkillsSection() {
 
         <div className="skills-grid">
           {skills.groups.map((group, index) => (
-            <article className="skill-card" key={group.title} data-reveal>
-              <span className="skill-number" aria-hidden="true">
-                0{index + 1}
-              </span>
-              <h3>{group.title}</h3>
+            <article className="skill-track" key={group.title}>
+              <header className="skill-track-heading">
+                <span className="skill-number" aria-hidden="true">
+                  0{index + 1}
+                </span>
+                <h3>{group.title}</h3>
+              </header>
               <ul className="skill-list">
                 {group.skills.map((skill) => (
-                  <li key={skill.name}>
+                  <li className="skill-mark" key={skill.name}>
                     <i className={skill.icon} aria-hidden="true" />
                     <span>{skill.name}</span>
                   </li>

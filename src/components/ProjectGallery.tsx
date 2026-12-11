@@ -83,7 +83,10 @@ function ProjectGallery() {
                   aria-label={projects.projectTechnologiesLabel}
                 >
                   {project.technologies.map((technology) => (
-                    <li key={technology}>{technology}</li>
+                    <li key={technology}>
+                      <i className={projects.technologyIcons[technology]} aria-hidden="true" />
+                      <span>{technology}</span>
+                    </li>
                   ))}
                 </ul>
                 <button
@@ -162,7 +165,10 @@ function ProjectGallery() {
                 aria-label={projects.projectTechnologiesLabel}
               >
                 {selectedProject.technologies.map((technology) => (
-                  <li key={technology}>{technology}</li>
+                  <li key={technology}>
+                    <i className={projects.technologyIcons[technology]} aria-hidden="true" />
+                    <span>{technology}</span>
+                  </li>
                 ))}
               </ul>
               <div className="project-modal-links">
